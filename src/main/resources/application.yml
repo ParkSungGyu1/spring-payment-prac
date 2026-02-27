@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: payment
+
+  datasource:
+    url: jdbc:mysql://127.0.0.1:3306/payment_db
+    username: root
+    password: "0000"
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: create
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        dialect: org.hibernate.dialect.MySQLDialect
+
+portone:
+  api:
+    base-url: "https://api.portone.io"
+    secret: "4ktUo4dQIsPF1mA9JDqkdop8q6WHLhFGgWn0PX0XrBLV99yKSTzEK1VI5CUpCSPV1oVOPOVxPtw1sPOx"
+  webhook:
+    secret: "whsec_NFFhLsy4btri625UkvfHnE1zQ9Pdpj7G7MUEXVvu+3E="
